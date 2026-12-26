@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside one beat · Return2Deerskin</title>
+<style>
+*{box-sizing:border-box}body{background:#101917;color:#eee9d9;margin:5vw auto;width:min(92%,1050px);font:16px/1.5 system-ui}
+header,section,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer{font:13px monospace;color:#93cbbb;letter-spacing:1px}a{color:inherit}
+h1,h2{font:normal clamp(40px,7vw,80px)/1 Georgia;margin:38px 0 15px;letter-spacing:-.05em}
+h2{font-size:36px}p{max-width:740px;color:#c0cec7}select,button{background:#20342f;border:1px solid #45655b;border-radius:6px;color:inherit;padding:9px;font:inherit}
+button{color:#a2e8cc;cursor:pointer}section{justify-content:flex-start;margin:22px 0}
+strong{color:#87eed3}b{color:#ffc37c}svg{display:block;width:100%;margin-top:5px;background:#172522;border-radius:8px}
+input{width:100%;accent-color:#ffc37c}footer{margin-top:26px;padding:18px 0;border-top:1px solid #365149}
+output{display:block;min-height:44px;font:16px/1.6 monospace;color:#ffc37c}
+</style>
+<header>GEOMETRIC NEURON / 11 <a href="running.html">Running recall ↗</a></header>
+<h1>Inside one beat</h1>
+<p>Keep the slow cycle at 59 ticks. Change the pipeline delay and watch the fine ripple move. Each column asks what happens if a weak two-tick pulse starts there.</p>
+<section><label>Delay <select id="delay"><option>3</option><option selected>4</option><option>5</option></select></label>
+<label>Pulse weight <select id="gain"><option value="weak">0.20</option><option value="stronger">0.21</option></select></label><span id="period"></span></section>
+<svg id="plot" viewBox="0 0 960 300" role="img" aria-label="Loop reading, weak pulse delay and successful recalls by phase"></svg>
+<input type="range" min="0" max="58" value="41" id="phase" aria-label="Pulse phase"><output id="detail"></output>
+<p><strong>Mint</strong> shows the loop reading and phases where the next high sample moved by at least 40 ticks. <b>Gold</b> shows exact 8 → 16 → 10 recall after pulsing four synchronized loops and cueing A after d + 2 ticks. A delayed beat alone does not guarantee a recovered sheet.</p>
+<h2>One pulse, two memories</h2>
+<p>A fifth loop receives the same pulse at two different times. Whether it beats in a fixed window selects one of two separately taught memories. Inspect two recorded requests at delay 4 and weight 0.20.</p>
+<section><button id="a">Phase 33</button><button id="b">Phase 37</button></section>
+<output id="sequence"></output>
+<footer>RECORDED EXPERIMENTS <a href="https://github.com/anttiluode/Return2Deerskin/blob/main/ROUND11.md">Methods and limits ↗</a></footer>
+<script src="pac_data.js"></script>
+<script>
+const el=id=>document.getElementById(id);
+function draw(){
+ const d=+el('delay').value,r=runs[d-3],p=+el('phase').value,g=el('gain').value,
+ shifts=r.delays[0][g],hits=r.success[g==='weak'?'early':'stronger'],x=i=>28+i*15.55;
+ el('period').textContent='Window '+r.W+' · ripple every '+r.period+' ticks';
+ let svg='<g fill="#c0cec7" font-size="16"><text x="20" y="24">Loop reading</text><text x="20" y="173">Long delay</text><text x="20" y="233">Exact recall</text>';
+ svg+='<polyline fill="none" stroke="#87eed3" stroke-width="3" points="'+r.wave.map((v,i)=>x(i)+','+(144-v*26)).join(' ')+'"/>';
+ for(let i=0;i<59;i++){
+ for(const [y,v,col] of [[184,shifts[i]>=40,'#87eed3'],[244,hits[i],'#ffc37c']])
+ svg+='<rect x="'+(x(i)-6)+'" y="'+y+'" width="12" height="19" fill="'+(v?col:'#31443f')+'"/>';
+ if(i%5===0)svg+='<text x="'+x(i)+'" y="287" text-anchor="middle">'+i+'</text>';
+ }
+ el('plot').innerHTML=svg+'<path d="M'+x(p)+' 30v237" stroke="#fff" stroke-dasharray="4 3"/></g>';
+ el('detail').textContent='Phase '+p+' · next high shifted by '+shifts[p]+' ticks · '+(hits[p]?'exact recall':'miss');
+}
+function view(i){
+ const r=examples[i],seen=new Set(),first=r.events.filter(([u])=>!seen.has(u)&&seen.add(u));
+ el('sequence').textContent='Phase '+(33+4*i)+' · '+(r.selector_hits.length?'selector beat':'selector quiet')+' · '+first.map(([u,t])=>'ABCD'[u]+' @ '+t).join(' → ');
+}
+el('a').onclick=()=>view(0);el('b').onclick=()=>view(1);
+el('delay').onchange=el('gain').onchange=el('phase').oninput=draw;draw();view(0);
+</script></html>

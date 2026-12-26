@@ -1,0 +1,1920 @@
+{"seed": 100, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 100, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 100, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 100, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 100, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 100, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 100, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 100, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 100, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 100, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 100, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 100, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 100, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 100, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 100, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 100, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 100, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 30}
+{"seed": 100, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 100, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 100, "trial": 4, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 100, "trial": 5, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 22}
+{"seed": 100, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 100, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 100, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 100, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 100, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 100, "trial": 11, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 23}
+{"seed": 101, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 101, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 101, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 101, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 101, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 45}
+{"seed": 101, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 101, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 101, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 101, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 84}
+{"seed": 101, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 101, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 101, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 101, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 101, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 101, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 101, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 101, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 19}
+{"seed": 101, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 101, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 101, "trial": 4, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 101, "trial": 5, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 101, "trial": 6, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 101, "trial": 7, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 101, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 101, "trial": 9, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 34}
+{"seed": 101, "trial": 10, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 101, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 102, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 102, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 102, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 102, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 102, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 102, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 102, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 102, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 102, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 102, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 102, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 102, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 102, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 102, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 102, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 102, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 14], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 102, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 17}
+{"seed": 102, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 102, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 102, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 102, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [1, 4], [0, 5], [3, 13], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 102, "trial": 6, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 32}
+{"seed": 102, "trial": 7, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 102, "trial": 8, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 102, "trial": 9, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 23}
+{"seed": 102, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 102, "trial": 11, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 103, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 103, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 103, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 103, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 103, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 103, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 103, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 103, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 103, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 103, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 103, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 103, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 103, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 94}
+{"seed": 103, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 103, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 103, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 103, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 20}
+{"seed": 103, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 103, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 103, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 103, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 60}
+{"seed": 103, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 52}
+{"seed": 103, "trial": 7, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 103, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 103, "trial": 9, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 5], [3, 14], [2, 21], [0, 64], [1, 64]], "rest": 0, "wait": 76}
+{"seed": 103, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 103, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 21}
+{"seed": 104, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 104, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 104, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 173}
+{"seed": 104, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 104, "trial": 0, "arm": "settle_late", "events": [[0, 5], [2, 8], [3, 13], [1, 55], [0, 64]], "rest": 120, "wait": 173}
+{"seed": 104, "trial": 1, "arm": "settle_late", "events": [[0, 5], [2, 7], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 120, "wait": 183}
+{"seed": 104, "trial": 2, "arm": "settle_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 120, "wait": 180}
+{"seed": 104, "trial": 3, "arm": "settle_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 120, "wait": 201}
+{"seed": 104, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 104, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 104, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 91}
+{"seed": 104, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 104, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 104, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 104, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 104, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 104, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 104, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 78}
+{"seed": 104, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 104, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 104, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 104, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [2, 8], [3, 13], [1, 55], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 104, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [2, 7], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 104, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 104, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 23}
+{"seed": 104, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 82}
+{"seed": 104, "trial": 5, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 13], [3, 14], [2, 29], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 104, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 104, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 29}
+{"seed": 104, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 104, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [1, 4], [0, 5], [3, 13], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 52}
+{"seed": 104, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [3, 6], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 104, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 44], [2, 60], [0, 64]], "rest": 0, "wait": 60}
+{"seed": 105, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 105, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 105, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 105, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 78}
+{"seed": 105, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 70}
+{"seed": 105, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 105, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 105, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 105, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 105, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 61}
+{"seed": 105, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 70}
+{"seed": 105, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 105, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 105, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 105, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 105, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 78}
+{"seed": 105, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 105, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 105, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 105, "trial": 4, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 105, "trial": 5, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 70}
+{"seed": 105, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 105, "trial": 7, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 105, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 105, "trial": 9, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 105, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [3, 8], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 105, "trial": 11, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 31}
+{"seed": 106, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 106, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 106, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 106, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 89}
+{"seed": 106, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 98}
+{"seed": 106, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 106, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 106, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 106, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 94}
+{"seed": 106, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 106, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 106, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 106, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 106, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 78}
+{"seed": 106, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 106, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 14], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 89}
+{"seed": 106, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 106, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 106, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 106, "trial": 4, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 106, "trial": 5, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 106, "trial": 6, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 106, "trial": 7, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 25}
+{"seed": 106, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 106, "trial": 9, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 24}
+{"seed": 106, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 106, "trial": 11, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 5], [3, 14], [2, 21], [0, 64], [1, 64]], "rest": 0, "wait": 77}
+{"seed": 107, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 107, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 107, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 107, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 35}
+{"seed": 107, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 107, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 107, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 107, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 98}
+{"seed": 107, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 107, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 107, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 107, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 107, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 107, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 84}
+{"seed": 107, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 107, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 35}
+{"seed": 107, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 107, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 107, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 37}
+{"seed": 107, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 107, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 36}
+{"seed": 107, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 107, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 26}
+{"seed": 107, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 107, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 107, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 84}
+{"seed": 107, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 70}
+{"seed": 108, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 108, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 108, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 160}
+{"seed": 108, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 108, "trial": 0, "arm": "settle_late", "events": [[0, 5], [2, 13], [2, 15], [3, 23], [1, 57], [0, 64]], "rest": 120, "wait": 160}
+{"seed": 108, "trial": 1, "arm": "settle_late", "events": [[1, 2], [2, 4], [0, 5], [3, 13], [1, 60], [2, 62], [0, 64]], "rest": 120, "wait": 188}
+{"seed": 108, "trial": 2, "arm": "settle_late", "events": [[2, 2], [0, 4], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 169}
+{"seed": 108, "trial": 3, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 172}
+{"seed": 108, "trial": 4, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 148}
+{"seed": 108, "trial": 5, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 196}
+{"seed": 108, "trial": 6, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 190}
+{"seed": 108, "trial": 7, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 162}
+{"seed": 108, "trial": 8, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 192}
+{"seed": 108, "trial": 9, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 180}
+{"seed": 108, "trial": 10, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 152}
+{"seed": 108, "trial": 11, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 120, "wait": 160}
+{"seed": 108, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 108, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 108, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 108, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 108, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 108, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 108, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 108, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 108, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 108, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 89}
+{"seed": 108, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 61}
+{"seed": 108, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 108, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [2, 13], [2, 15], [3, 23], [1, 57], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 108, "trial": 1, "arm": "stagger_late", "events": [[1, 3], [0, 5], [2, 5], [3, 14], [1, 61], [2, 63], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 108, "trial": 2, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 4], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 108, "trial": 3, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 108, "trial": 4, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 30}
+{"seed": 108, "trial": 5, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 19}
+{"seed": 108, "trial": 6, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 108, "trial": 7, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 108, "trial": 8, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 108, "trial": 9, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 108, "trial": 10, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 34}
+{"seed": 108, "trial": 11, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 109, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 109, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 109, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 109, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 109, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 109, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 109, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 109, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 109, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 109, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 109, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 109, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 109, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 109, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 109, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 109, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 14], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 109, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 23}
+{"seed": 109, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 109, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 109, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 109, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 109, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 109, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 26}
+{"seed": 109, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 109, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 109, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 109, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 110, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 110, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 110, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 110, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 110, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 110, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 110, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 110, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 110, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 110, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 110, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 110, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 110, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 110, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 110, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 110, "trial": 0, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 110, "trial": 1, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 110, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 110, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 110, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 52}
+{"seed": 110, "trial": 5, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 110, "trial": 6, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 110, "trial": 7, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 110, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 110, "trial": 9, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 60}
+{"seed": 110, "trial": 10, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 110, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 111, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 111, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 111, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 111, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 111, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 111, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 111, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 111, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 111, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 111, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 111, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 111, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 111, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 82}
+{"seed": 111, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 111, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 111, "trial": 0, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 111, "trial": 1, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 24}
+{"seed": 111, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 111, "trial": 3, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 111, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 111, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 25}
+{"seed": 111, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 111, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 24}
+{"seed": 111, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 111, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 111, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 111, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 112, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 112, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 112, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 112, "trial": 0, "arm": "stagger", "events": [[0, 5], [2, 5], [1, 13], [3, 15], [2, 29], [0, 64]], "rest": 0, "wait": 61}
+{"seed": 112, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 112, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 112, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 112, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 112, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 112, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 112, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 112, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 61}
+{"seed": 112, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 84}
+{"seed": 112, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 112, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 112, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [2, 5], [3, 15], [1, 47], [2, 63], [0, 64]], "rest": 0, "wait": 61}
+{"seed": 112, "trial": 1, "arm": "stagger_late", "events": [[0, 4], [2, 4], [1, 12], [3, 14], [2, 28], [0, 64]], "rest": 0, "wait": 28}
+{"seed": 112, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 56], [0, 64]], "rest": 0, "wait": 63}
+{"seed": 112, "trial": 3, "arm": "stagger_late", "events": [[1, 3], [2, 4], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 112, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [3, 8], [2, 12], [1, 54], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 112, "trial": 5, "arm": "stagger_late", "events": [[0, 5], [3, 9], [1, 13], [2, 14], [3, 24], [2, 29], [0, 65]], "rest": 0, "wait": 45}
+{"seed": 112, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [3, 8], [2, 14], [3, 24], [1, 56], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 112, "trial": 7, "arm": "stagger_late", "events": [[1, 2], [2, 3], [0, 5], [3, 13], [2, 18], [1, 60], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 112, "trial": 8, "arm": "stagger_late", "events": [[0, 1], [0, 5], [3, 9], [2, 13], [1, 55], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 112, "trial": 9, "arm": "stagger_late", "events": [[0, 5], [3, 8], [1, 13], [2, 13], [3, 23], [2, 29], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 112, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 112, "trial": 11, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 113, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 113, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 113, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 113, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 113, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 113, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 113, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 113, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 113, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 113, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 113, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 113, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 113, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 113, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 113, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 113, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [2, 5], [3, 13], [3, 15], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 113, "trial": 1, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 13], [3, 14], [2, 29], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 113, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 113, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 113, "trial": 4, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 113, "trial": 5, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 24}
+{"seed": 113, "trial": 6, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 113, "trial": 7, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 113, "trial": 8, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 113, "trial": 9, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 113, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 113, "trial": 11, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 114, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 114, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 114, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 114, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 114, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 114, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 114, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 114, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 114, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 114, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 114, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 114, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 114, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 84}
+{"seed": 114, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 114, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 114, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 14], [1, 47], [2, 63], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 114, "trial": 1, "arm": "stagger_late", "events": [[0, 4], [2, 4], [1, 12], [3, 13], [2, 28], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 114, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 46], [2, 61], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 114, "trial": 3, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 17}
+{"seed": 114, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 114, "trial": 5, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 114, "trial": 6, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 114, "trial": 7, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 31}
+{"seed": 114, "trial": 8, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 114, "trial": 9, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 114, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 114, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 115, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 115, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 115, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 115, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 115, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 115, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 115, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 115, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 82}
+{"seed": 115, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 115, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 87}
+{"seed": 115, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 115, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 115, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 115, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 115, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 115, "trial": 0, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 115, "trial": 1, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 23}
+{"seed": 115, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 115, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 115, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 115, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 115, "trial": 6, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 87}
+{"seed": 115, "trial": 7, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 21}
+{"seed": 115, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 115, "trial": 9, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 115, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 115, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [1, 4], [0, 5], [3, 13], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 116, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 116, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 116, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 173}
+{"seed": 116, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 116, "trial": 0, "arm": "settle_late", "events": [[0, 2], [0, 5], [1, 10], [2, 12], [3, 13], [0, 64]], "rest": 120, "wait": 173}
+{"seed": 116, "trial": 1, "arm": "settle_late", "events": [[0, 5], [2, 13], [2, 16], [3, 23], [1, 58], [0, 64]], "rest": 120, "wait": 192}
+{"seed": 116, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 116, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 116, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 87}
+{"seed": 116, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 116, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 116, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 116, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 98}
+{"seed": 116, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 60}
+{"seed": 116, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 116, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 116, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 116, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 116, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 116, "trial": 0, "arm": "stagger_late", "events": [[0, 2], [0, 5], [1, 10], [2, 12], [3, 13], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 116, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [2, 13], [2, 16], [3, 23], [1, 58], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 116, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 5], [3, 15], [1, 47], [2, 63], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 116, "trial": 3, "arm": "stagger_late", "events": [[0, 3], [2, 3], [0, 5], [1, 11], [3, 13], [2, 27], [0, 64]], "rest": 0, "wait": 52}
+{"seed": 116, "trial": 4, "arm": "stagger_late", "events": [[2, 3], [0, 5], [2, 5], [3, 13], [1, 47], [2, 63], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 116, "trial": 5, "arm": "stagger_late", "events": [[0, 5], [2, 5], [1, 13], [3, 14], [2, 29], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 116, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 116, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 116, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 116, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 116, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 116, "trial": 11, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 117, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 117, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 117, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 165}
+{"seed": 117, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 117, "trial": 0, "arm": "settle_late", "events": [[0, 3], [0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 165}
+{"seed": 117, "trial": 1, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 183}
+{"seed": 117, "trial": 2, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 176}
+{"seed": 117, "trial": 3, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 145}
+{"seed": 117, "trial": 4, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 178}
+{"seed": 117, "trial": 5, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 184}
+{"seed": 117, "trial": 6, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 148}
+{"seed": 117, "trial": 7, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 188}
+{"seed": 117, "trial": 8, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 147}
+{"seed": 117, "trial": 9, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 138}
+{"seed": 117, "trial": 10, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 183}
+{"seed": 117, "trial": 11, "arm": "settle_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 120, "wait": 179}
+{"seed": 117, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 117, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 117, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 117, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 117, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 87}
+{"seed": 117, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 117, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 117, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 117, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 117, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 117, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 117, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 117, "trial": 0, "arm": "stagger_late", "events": [[0, 3], [0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 47}
+{"seed": 117, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 65}
+{"seed": 117, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 58}
+{"seed": 117, "trial": 3, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 27}
+{"seed": 117, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 60}
+{"seed": 117, "trial": 5, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 66}
+{"seed": 117, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 30}
+{"seed": 117, "trial": 7, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 70}
+{"seed": 117, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 29}
+{"seed": 117, "trial": 9, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 20}
+{"seed": 117, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 65}
+{"seed": 117, "trial": 11, "arm": "stagger_late", "events": [[0, 5], [1, 6], [2, 11], [3, 13], [0, 64], [1, 64]], "rest": 0, "wait": 61}
+{"seed": 118, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 118, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 118, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 157}
+{"seed": 118, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 118, "trial": 0, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 157}
+{"seed": 118, "trial": 1, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 157}
+{"seed": 118, "trial": 2, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 163}
+{"seed": 118, "trial": 3, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 145}
+{"seed": 118, "trial": 4, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 176}
+{"seed": 118, "trial": 5, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 179}
+{"seed": 118, "trial": 6, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 151}
+{"seed": 118, "trial": 7, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 155}
+{"seed": 118, "trial": 8, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 145}
+{"seed": 118, "trial": 9, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 156}
+{"seed": 118, "trial": 10, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 156}
+{"seed": 118, "trial": 11, "arm": "settle_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 120, "wait": 170}
+{"seed": 118, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 118, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 118, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 118, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 118, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 118, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 118, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 60}
+{"seed": 118, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 118, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 118, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 118, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 118, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 118, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 39}
+{"seed": 118, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 39}
+{"seed": 118, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 45}
+{"seed": 118, "trial": 3, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 27}
+{"seed": 118, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 58}
+{"seed": 118, "trial": 5, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 61}
+{"seed": 118, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 33}
+{"seed": 118, "trial": 7, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 37}
+{"seed": 118, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 27}
+{"seed": 118, "trial": 9, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 38}
+{"seed": 118, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 38}
+{"seed": 118, "trial": 11, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 12], [2, 13], [0, 64], [1, 64]], "rest": 0, "wait": 52}
+{"seed": 119, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 119, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 119, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 119, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 119, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 119, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 119, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 119, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 87}
+{"seed": 119, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 119, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 63}
+{"seed": 119, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 119, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 119, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 119, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 82}
+{"seed": 119, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 119, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 119, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 14], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 119, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 119, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 63}
+{"seed": 119, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 70}
+{"seed": 119, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 119, "trial": 5, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 5], [3, 14], [2, 21], [0, 64], [1, 64]], "rest": 0, "wait": 45}
+{"seed": 119, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 119, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 119, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 119, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 119, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 119, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 32}
+{"seed": 120, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 120, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 120, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 120, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 89}
+{"seed": 120, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 120, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 120, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 120, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 120, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 120, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 120, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 94}
+{"seed": 120, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 120, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 120, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 120, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 120, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 14], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 89}
+{"seed": 120, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 29}
+{"seed": 120, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 52}
+{"seed": 120, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 29}
+{"seed": 120, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 80}
+{"seed": 120, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 30}
+{"seed": 120, "trial": 6, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 120, "trial": 7, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 120, "trial": 8, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 120, "trial": 9, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 120, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 120, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 29}
+{"seed": 121, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 121, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 121, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 203}
+{"seed": 121, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 121, "trial": 0, "arm": "settle_late", "events": [[0, 5], [3, 8], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 120, "wait": 203}
+{"seed": 121, "trial": 1, "arm": "settle_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 120, "wait": 181}
+{"seed": 121, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 121, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 121, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 121, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 121, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 121, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 121, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 121, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 121, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 121, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 121, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 82}
+{"seed": 121, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 45}
+{"seed": 121, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 121, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [3, 8], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 121, "trial": 1, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 121, "trial": 2, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 90}
+{"seed": 121, "trial": 3, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 121, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 121, "trial": 5, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 121, "trial": 6, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 32}
+{"seed": 121, "trial": 7, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 70}
+{"seed": 121, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 121, "trial": 9, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 121, "trial": 10, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 35}
+{"seed": 121, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 36}
+{"seed": 122, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 122, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 122, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 122, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [3, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 122, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 91}
+{"seed": 122, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 122, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 89}
+{"seed": 122, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 122, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 83}
+{"seed": 122, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 74}
+{"seed": 122, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 122, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 122, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 122, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 122, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 45}
+{"seed": 122, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 122, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 122, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 122, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 72}
+{"seed": 122, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 33}
+{"seed": 122, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 122, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 122, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 122, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 122, "trial": 9, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 5], [3, 14], [2, 21], [0, 64], [1, 64]], "rest": 0, "wait": 77}
+{"seed": 122, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 122, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 19}
+{"seed": 123, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 123, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 123, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 171}
+{"seed": 123, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 123, "trial": 0, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 171}
+{"seed": 123, "trial": 1, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 138}
+{"seed": 123, "trial": 2, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 133}
+{"seed": 123, "trial": 3, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 164}
+{"seed": 123, "trial": 4, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 167}
+{"seed": 123, "trial": 5, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 135}
+{"seed": 123, "trial": 6, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 144}
+{"seed": 123, "trial": 7, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 147}
+{"seed": 123, "trial": 8, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 160}
+{"seed": 123, "trial": 9, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 157}
+{"seed": 123, "trial": 10, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 184}
+{"seed": 123, "trial": 11, "arm": "settle_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 120, "wait": 167}
+{"seed": 123, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 123, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 123, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 123, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 123, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 123, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 123, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 123, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 123, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 123, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 123, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 123, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 123, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 0, "wait": 53}
+{"seed": 123, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 0, "wait": 20}
+{"seed": 123, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 0, "wait": 15}
+{"seed": 123, "trial": 3, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 64], [1, 65]], "rest": 0, "wait": 46}
+{"seed": 123, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 8], [2, 12], [0, 64], [1, 64]], "rest": 0, "wait": 50}
+{"seed": 123, "trial": 5, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 65], [1, 65]], "rest": 0, "wait": 16}
+{"seed": 123, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 65], [1, 65]], "rest": 0, "wait": 26}
+{"seed": 123, "trial": 7, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 65], [1, 65]], "rest": 0, "wait": 29}
+{"seed": 123, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 65], [1, 65]], "rest": 0, "wait": 42}
+{"seed": 123, "trial": 9, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 65], [1, 65]], "rest": 0, "wait": 39}
+{"seed": 123, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [1, 7], [3, 9], [2, 13], [0, 65], [1, 65]], "rest": 0, "wait": 66}
+{"seed": 123, "trial": 11, "arm": "stagger_late", "events": [[0, 5], [1, 6], [3, 8], [2, 12], [0, 64], [1, 64]], "rest": 0, "wait": 50}
+{"seed": 124, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 124, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 124, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 124, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 124, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 124, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 124, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 124, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 124, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 124, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 124, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 124, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 70}
+{"seed": 124, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 124, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 98}
+{"seed": 124, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 124, "trial": 0, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 46], [2, 61], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 124, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 124, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 42}
+{"seed": 124, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 124, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 124, "trial": 5, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 124, "trial": 6, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 43}
+{"seed": 124, "trial": 7, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 22}
+{"seed": 124, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 60}
+{"seed": 124, "trial": 9, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 29}
+{"seed": 124, "trial": 10, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 88}
+{"seed": 124, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 125, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 28}
+{"seed": 125, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 125, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 146}
+{"seed": 125, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 125, "trial": 0, "arm": "settle_late", "events": [[0, 5], [1, 8], [3, 11], [2, 13], [0, 64]], "rest": 120, "wait": 146}
+{"seed": 125, "trial": 1, "arm": "settle_late", "events": [[0, 5], [1, 9], [3, 11], [1, 13], [2, 13], [0, 64]], "rest": 120, "wait": 186}
+{"seed": 125, "trial": 2, "arm": "settle_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 120, "wait": 200}
+{"seed": 125, "trial": 3, "arm": "settle_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 120, "wait": 195}
+{"seed": 125, "trial": 4, "arm": "settle_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 120, "wait": 165}
+{"seed": 125, "trial": 5, "arm": "settle_late", "events": [[2, 3], [1, 4], [0, 5], [3, 13], [2, 20], [1, 62], [0, 64]], "rest": 120, "wait": 194}
+{"seed": 125, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 125, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 125, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 125, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 125, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 125, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 125, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 28}
+{"seed": 125, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 95}
+{"seed": 125, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 92}
+{"seed": 125, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 125, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 125, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 125, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 45}
+{"seed": 125, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 125, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 60}
+{"seed": 125, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 78}
+{"seed": 125, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 125, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 125, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [1, 8], [3, 11], [2, 13], [0, 64]], "rest": 0, "wait": 28}
+{"seed": 125, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [1, 9], [3, 11], [1, 13], [2, 13], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 125, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 82}
+{"seed": 125, "trial": 3, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 125, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 125, "trial": 5, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 5], [3, 14], [2, 21], [0, 64], [1, 64]], "rest": 0, "wait": 75}
+{"seed": 125, "trial": 6, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 37}
+{"seed": 125, "trial": 7, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 60], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 125, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [3, 12], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 34}
+{"seed": 125, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 78}
+{"seed": 125, "trial": 10, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 125, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 126, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 126, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 126, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 145}
+{"seed": 126, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 126, "trial": 0, "arm": "settle_late", "events": [[0, 5], [1, 9], [2, 12], [1, 13], [3, 13], [0, 64]], "rest": 120, "wait": 145}
+{"seed": 126, "trial": 1, "arm": "settle_late", "events": [[0, 5], [2, 11], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 120, "wait": 158}
+{"seed": 126, "trial": 2, "arm": "settle_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 120, "wait": 185}
+{"seed": 126, "trial": 3, "arm": "settle_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 120, "wait": 167}
+{"seed": 126, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 126, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 126, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 66}
+{"seed": 126, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 126, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 126, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 126, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 126, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 77}
+{"seed": 126, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 52}
+{"seed": 126, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 46}
+{"seed": 126, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 126, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 126, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 62}
+{"seed": 126, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [1, 9], [2, 12], [1, 13], [3, 13], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 126, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [2, 11], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 40}
+{"seed": 126, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 126, "trial": 3, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 126, "trial": 4, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 37}
+{"seed": 126, "trial": 5, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 126, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 67}
+{"seed": 126, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 35}
+{"seed": 126, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 36}
+{"seed": 126, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 21}
+{"seed": 126, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 126, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 36}
+{"seed": 127, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 19}
+{"seed": 127, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 127, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 137}
+{"seed": 127, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 127, "trial": 0, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 137}
+{"seed": 127, "trial": 1, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 189}
+{"seed": 127, "trial": 2, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 144}
+{"seed": 127, "trial": 3, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 141}
+{"seed": 127, "trial": 4, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 142}
+{"seed": 127, "trial": 5, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 147}
+{"seed": 127, "trial": 6, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 156}
+{"seed": 127, "trial": 7, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 177}
+{"seed": 127, "trial": 8, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 152}
+{"seed": 127, "trial": 9, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 150}
+{"seed": 127, "trial": 10, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 187}
+{"seed": 127, "trial": 11, "arm": "settle_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 120, "wait": 173}
+{"seed": 127, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 19}
+{"seed": 127, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 98}
+{"seed": 127, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 127, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 127, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 127, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 56}
+{"seed": 127, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 127, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 86}
+{"seed": 127, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 61}
+{"seed": 127, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 127, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 96}
+{"seed": 127, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 82}
+{"seed": 127, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 19}
+{"seed": 127, "trial": 1, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 71}
+{"seed": 127, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 26}
+{"seed": 127, "trial": 3, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 23}
+{"seed": 127, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 24}
+{"seed": 127, "trial": 5, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 29}
+{"seed": 127, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 38}
+{"seed": 127, "trial": 7, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 59}
+{"seed": 127, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 34}
+{"seed": 127, "trial": 9, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 32}
+{"seed": 127, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 69}
+{"seed": 127, "trial": 11, "arm": "stagger_late", "events": [[0, 5], [1, 5], [0, 8], [3, 11], [2, 13], [1, 63]], "rest": 0, "wait": 55}
+{"seed": 128, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 128, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 128, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 128, "trial": 0, "arm": "stagger", "events": [[0, 5], [2, 5], [1, 13], [3, 15], [2, 29], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 128, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 128, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 128, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 128, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 63}
+{"seed": 128, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 128, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 84}
+{"seed": 128, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 45}
+{"seed": 128, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 87}
+{"seed": 128, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 128, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 128, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 69}
+{"seed": 128, "trial": 0, "arm": "stagger_late", "events": [[0, 5], [2, 5], [3, 13], [3, 15], [1, 48], [0, 64], [2, 64]], "rest": 0, "wait": 59}
+{"seed": 128, "trial": 1, "arm": "stagger_late", "events": [[0, 3], [2, 4], [0, 5], [1, 11], [3, 13], [2, 27], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 128, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [2, 15], [3, 23], [1, 57], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 128, "trial": 3, "arm": "stagger_late", "events": [[1, 3], [0, 5], [2, 5], [3, 14], [1, 61], [2, 63], [0, 64]], "rest": 0, "wait": 25}
+{"seed": 128, "trial": 4, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 4], [3, 13], [1, 59], [2, 61], [0, 64]], "rest": 0, "wait": 38}
+{"seed": 128, "trial": 5, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 0, "wait": 50}
+{"seed": 128, "trial": 6, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 65]], "rest": 0, "wait": 56}
+{"seed": 128, "trial": 7, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 65]], "rest": 0, "wait": 18}
+{"seed": 128, "trial": 8, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 65]], "rest": 0, "wait": 60}
+{"seed": 128, "trial": 9, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 65]], "rest": 0, "wait": 73}
+{"seed": 128, "trial": 10, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 58], [2, 60], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 128, "trial": 11, "arm": "stagger_late", "events": [[1, 1], [2, 3], [0, 5], [3, 13], [1, 59], [2, 61], [0, 65]], "rest": 0, "wait": 41}
+{"seed": 129, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 129, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 129, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 129, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [3, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 129, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 129, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 129, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 129, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 129, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 129, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 64}
+{"seed": 129, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 52}
+{"seed": 129, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 51}
+{"seed": 129, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 53}
+{"seed": 129, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 91}
+{"seed": 129, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 129, "trial": 0, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 129, "trial": 1, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 129, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 79}
+{"seed": 129, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 39}
+{"seed": 129, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 129, "trial": 5, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 32}
+{"seed": 129, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [3, 8], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 129, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 35}
+{"seed": 129, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 129, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 27}
+{"seed": 129, "trial": 10, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 91}
+{"seed": 129, "trial": 11, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 130, "trial": 0, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 130, "trial": 0, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 130, "trial": 0, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 1, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 130, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 130, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 63}
+{"seed": 130, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 130, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 130, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 68}
+{"seed": 130, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 94}
+{"seed": 130, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 81}
+{"seed": 130, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 63}
+{"seed": 130, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 130, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 130, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 55}
+{"seed": 130, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 130, "trial": 0, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 14], [1, 46], [2, 62], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 130, "trial": 1, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 37}
+{"seed": 130, "trial": 2, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 130, "trial": 3, "arm": "stagger_late", "events": [[1, 3], [2, 3], [0, 5], [3, 13], [2, 19], [1, 61], [0, 64]], "rest": 0, "wait": 57}
+{"seed": 130, "trial": 4, "arm": "stagger_late", "events": [[0, 5], [3, 7], [2, 12], [3, 22], [1, 54], [0, 64]], "rest": 0, "wait": 48}
+{"seed": 130, "trial": 5, "arm": "stagger_late", "events": [[2, 4], [0, 5], [1, 5], [3, 14], [2, 21], [0, 64], [1, 64]], "rest": 0, "wait": 76}
+{"seed": 130, "trial": 6, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 73}
+{"seed": 130, "trial": 7, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 37}
+{"seed": 130, "trial": 8, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 49}
+{"seed": 130, "trial": 9, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 41}
+{"seed": 130, "trial": 10, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 45}
+{"seed": 130, "trial": 11, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 45}
+{"seed": 131, "trial": 0, "arm": "direct", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 131, "trial": 1, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 2, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 3, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 4, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 5, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 6, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 7, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 8, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 9, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 10, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 11, "arm": "direct", "events": [], "rest": 0}
+{"seed": 131, "trial": 0, "arm": "settle", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 120, "wait": 194}
+{"seed": 131, "trial": 1, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 2, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 3, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 4, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 5, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 6, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 7, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 8, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 9, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 10, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 11, "arm": "settle", "events": [], "rest": 120}
+{"seed": 131, "trial": 0, "arm": "settle_late", "events": [[2, 3], [0, 5], [3, 13], [1, 57], [2, 61], [0, 64]], "rest": 120, "wait": 194}
+{"seed": 131, "trial": 1, "arm": "settle_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 120, "wait": 139}
+{"seed": 131, "trial": 2, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 3, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 4, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 5, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 6, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 7, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 8, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 9, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 10, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 11, "arm": "settle_late", "events": [], "rest": 120}
+{"seed": 131, "trial": 0, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 131, "trial": 1, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 131, "trial": 2, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 131, "trial": 3, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 131, "trial": 4, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 131, "trial": 5, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 84}
+{"seed": 131, "trial": 6, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 75}
+{"seed": 131, "trial": 7, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 93}
+{"seed": 131, "trial": 8, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 54}
+{"seed": 131, "trial": 9, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 47}
+{"seed": 131, "trial": 10, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 71}
+{"seed": 131, "trial": 11, "arm": "stagger", "events": [[0, 5], [1, 13], [2, 29], [3, 39], [0, 64]], "rest": 0, "wait": 97}
+{"seed": 131, "trial": 0, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 57], [2, 61], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 131, "trial": 1, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 21}
+{"seed": 131, "trial": 2, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 131, "trial": 3, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 59}
+{"seed": 131, "trial": 4, "arm": "stagger_late", "events": [[2, 3], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 85}
+{"seed": 131, "trial": 5, "arm": "stagger_late", "events": [[2, 2], [0, 5], [3, 12], [1, 13], [2, 29], [0, 64]], "rest": 0, "wait": 58}
+{"seed": 131, "trial": 6, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 65}
+{"seed": 131, "trial": 7, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 76}
+{"seed": 131, "trial": 8, "arm": "stagger_late", "events": [[2, 4], [0, 5], [3, 13], [1, 45], [2, 61], [0, 64]], "rest": 0, "wait": 44}
+{"seed": 131, "trial": 9, "arm": "stagger_late", "events": [[2, 3], [0, 5], [1, 13], [3, 13], [2, 29], [0, 64]], "rest": 0, "wait": 21}
+{"seed": 131, "trial": 10, "arm": "stagger_late", "events": [[0, 5], [2, 13], [3, 23], [1, 55], [0, 64]], "rest": 0, "wait": 61}
+{"seed": 131, "trial": 11, "arm": "stagger_late", "events": [[1, 4], [2, 4], [0, 5], [3, 14], [2, 20], [1, 62], [0, 64]], "rest": 0, "wait": 80}

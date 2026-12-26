@@ -1,5 +1,7 @@
 # Return2Deerskin
 
+**[Round 11 · Inside one beat](ROUND11.md)** · A fifth loop selects between two separately taught memories by the timing of a weak input. A second experiment replaces the strong hold with timed pulses, reaching 382/384 exact requests on new seeds. Open [pac.html](pac.html) locally to explore the traces.
+
 **[Round 10 · Recall while running](ROUND10.md)** · A 40-tick inhibitory hold recovered the mixed rhythm on 1,888/1,888 warm probes and 384/384 repeated requests. The loops and sheets keep evolving while inter-loop transmission pauses. Immediate recall still fails with the original settings. Open [running.html](running.html) locally to compare timelines.
 
 **[Round 9 results](ROUND9.md)** · A local slowdown during teaching shortened one replay interval. The 32/32 fresh-start result below fell to 0/1,888 exact first sequences after warming the loops and sheets. The new experiments also test competitive source selection and fractional wave speeds.
@@ -66,5 +68,6 @@ The last three commands regenerate results.json, followup.json and traces.js res
 ## Matched controls
 
 [All-onset results and methods](CONTROLS.md) compare continuous and restarted loops with intact and zero readout. Both retained phase and learned masks can reproduce the mixed rhythm under different conditions.
+
 
 
