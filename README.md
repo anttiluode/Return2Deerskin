@@ -1,5 +1,7 @@
 # Return2Deerskin
 
+**[Round 10 · Recall while running](ROUND10.md)** · A 40-tick inhibitory hold recovered the mixed rhythm on 1,888/1,888 warm probes and 384/384 repeated requests. The loops and sheets keep evolving while inter-loop transmission pauses. Immediate recall still fails with the original settings. Open [running.html](running.html) locally to compare timelines.
+
 **[Round 9 results](ROUND9.md)** · A local slowdown during teaching shortened one replay interval. The 32/32 fresh-start result below fell to 0/1,888 exact first sequences after warming the loops and sheets. The new experiments also test competitive source selection and fractional wave speeds.
 
 **Can a loop remember when to respond by learning where to listen?** In this four-loop simulation, yes, given a teacher and a fixed chain. A single cue reproduced the uneven rhythm **8 → 16 → 10** in 32 of 32 freshly initialized trials. Waiting 30 ticks before cueing reduced that to **11 of 32**.
@@ -64,4 +66,5 @@ The last three commands regenerate results.json, followup.json and traces.js res
 ## Matched controls
 
 [All-onset results and methods](CONTROLS.md) compare continuous and restarted loops with intact and zero readout. Both retained phase and learned masks can reproduce the mixed rhythm under different conditions.
+
 

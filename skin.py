@@ -17,6 +17,7 @@ class Skin:
     def __init__(self, seed):
         self.open = np.random.default_rng(seed).random((4, SIZE, SIZE)) >= .12
         self.open[:, MID-1:MID+2, MID-1:MID+2] = True
+        self.recovery = 40
         self.age = np.zeros_like(self.open, dtype=np.int16)
 
     def advance(self, beats, cold=None):
@@ -29,7 +30,7 @@ class Skin:
         near[:, :, :-1] |= f[:, :, 1:]
         ready = (a == 0) & self.open & near
         a[a > 0] += 1
-        a[a > 40] = 0
+        a[a > self.recovery] = 0
         # A cold cell spends one extra tick in transit before firing.
         if cold is not None:
             a[a == -1] = 1
@@ -42,13 +43,14 @@ class Skin:
 
 def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=False,
             wall=False, phase=0, idle=0, ticks=None, resume=None, save=None,
-            cold=None, competition=None, rate=None):
+            cold=None, competition=None, rate=None, recovery=40, fresh_sources=False, ext=None):
     if rate is not None:
         p, q, initial = rate
         if not (0 < p <= q and 0 <= initial < q) or slow or cold is not None or tutor is None:
             raise ValueError("Use a single fractional clock during teaching")
         clock = np.full(4, initial, dtype=int)
     skin = Skin(seed)
+    skin.recovery = recovery
     if cut:
         skin.open[:, MID-1:MID+2, MID-1:MID+2] = False
     if wall:
@@ -74,6 +76,8 @@ def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=
     for t in range(ticks):
         # The front visible at the end of the last step drives this step.
         front = skin.age == 1
+        if fresh_sources:
+            front &= (last > 0)[:, None, None]
         fire = np.zeros(4, bool)
         if tutor is not None:
             for i, tick in enumerate(tutor):
@@ -97,7 +101,7 @@ def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=
             if t == 0 and cue is not None:
                 fire[cue] = True
         start[fire] = t
-        high = col.step(force=np.where(fire | pending, STIM, np.nan)) > 3
+        high = col.step(ext=ext, force=np.where(fire | pending, STIM, np.nan)) > 3
         pending = fire
         on = high & ~prev
         prev = high

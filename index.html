@@ -12,7 +12,7 @@ canvas{width:100%;display:block;border-radius:5px;margin:8px 0}article{font:14px
 b{color:#ffc37c}i{color:#87eed3;font-style:normal}footer{margin-top:28px;border-top:1px solid #365149;padding-top:16px}a{color:inherit}
 @media(max-width:680px){main{grid-template-columns:1fr 1fr} article{font-size:12px}}
 </style>
-<header>GEOMETRIC NEURON / 09 <span>SEED 00 · RECORDED PROBE</span></header>
+<header>GEOMETRIC NEURON / 09 <span><a href="running.html">Round 10 · Recall in motion ↗</a></span></header>
 <h1>Return2Deerskin</h1>
 <p>Where does a rhythm live? Each beat sends a <i>wave</i> across a perforated sheet. When it reaches the <b>gold listening cells</b>, the next loop gets a stimulus. The fourth sheet has no listener.</p>
 <div class="tools"><label>Teaching <select id="pattern"><option value="mixed">8 → 16 → 10</option><option value="cold">Mixed · cold ring on B</option><option value="east">Mixed · cold east arc</option><option value="half">Mixed · half speed</option></select></label>
@@ -60,5 +60,6 @@ run.onclick=()=>{if(timer)return stop();if(+timeBar.value===90)timeBar.value=1;
 el('reset').onclick=()=>{stop();timeBar.value=1;draw()};
 timeBar.oninput=draw;el('pattern').onchange=el('mode').onchange=draw;draw();
 </script></html>
+
 
 

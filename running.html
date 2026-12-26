@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recall in motion · Return2Deerskin</title>
+<style>
+*{box-sizing:border-box}body{margin:5vw auto;background:#101917;color:#efeada;font:16px/1.5 system-ui;width:min(92%,1060px)}
+header,section,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer{font:13px monospace;color:#93cbbb;letter-spacing:1px}a{color:inherit}
+h1{font:normal clamp(40px,7vw,80px)/1 Georgia;margin:38px 0 15px;letter-spacing:-.05em}
+p{max-width:740px;color:#c0cec7}select,button{background:#20342f;border:1px solid #45655b;border-radius:6px;color:inherit;padding:9px;font:inherit}
+button{color:#a2e8cc;cursor:pointer}section{justify-content:flex-start;margin:22px 0}
+article{border-top:1px solid #365149;padding:12px 0}strong{color:#87eed3}small{color:#ffc37c}svg{display:block;width:100%;margin-top:5px}
+footer{padding-top:18px;border-top:1px solid #365149}
+</style>
+<header>GEOMETRIC NEURON / 10 <a href="index.html">Wave lab ↗</a></header>
+<h1>Recall in motion</h1>
+<p>Four loops are already beating. Compare 40 ticks of inhibition with waiting alone, then compare an 18-tick preparation pulse with different readout settings. The pulse trials use faster sheet recovery. Each row follows its own continuous run.</p>
+<section><label>Seed <select id="seed"></select></label><label>Request <select id="trial"></select></label><button id="next">Next request →</button></section>
+<p><small>Gold</small> shows preparation. The vertical line marks the cue. Rings mark the target times. <strong>Mint</strong> marks first response beats, and grey dots are later beats. Times below are relative to the cue.</p>
+<main id="plots"></main>
+<footer>32 SEEDS × 12 REQUESTS <a href="https://github.com/anttiluode/Return2Deerskin/blob/main/ROUND10.md">Methods and limits ↗</a></footer>
+<script src="requests.js"></script>
+<script>
+const seed=document.querySelector('#seed'),trial=document.querySelector('#trial'),plots=document.querySelector('#plots');
+for(let i=100;i<132;i++)seed.add(new Option(i,i));
+for(let i=1;i<=12;i++)trial.add(new Option(i,i-1));
+const x=t=>42+7.8*(t+40), y=i=>22+25*i;
+function panel(key,title){
+ const [prep,beats]=records[seed.value][trial.value][key],goal=key==='short'?[5,13,21,29]:[5,13,29,39];
+ const first=goal.map((_,i)=>beats.find(b=>b[0]===i)?.[1]);
+ const ok=goal.every((v,i)=>first[i]===v);
+ const duration=key==="hold"||key==="wait"?40:18;
+ let s='<rect x="'+x(-duration)+'" y="6" width="'+(duration*7.8)+'" height="105" fill="#362f25"/><path d="M354 6v105" stroke="#fff"/>';
+ for(let i=0;i<4;i++){
+ s+='<text x="12" y="'+(y(i)+5)+'" fill="#c0cec7">'+'ABCD'[i]+'</text><path d="M42 '+y(i)+'h830" stroke="#41544e"/>';
+ s+='<circle cx="'+x(goal[i])+'" cy="'+y(i)+'" r="9" stroke="#efead9" fill="none"/>';
+ }
+ for(const [i,t] of prep)s+='<circle cx="'+x(t-duration)+'" cy="'+y(i)+'" r="5" fill="#ffc37c"/>';
+ for(const [i,t] of beats)s+='<circle cx="'+x(t)+'" cy="'+y(i)+'" r="5" fill="'+(first[i]===t?'#87eed3':'#82928d')+'"/>';
+ for(const t of [-40,-18,0,10,20,30,40,50,60])s+='<text text-anchor="middle" x="'+x(t)+'" y="132" fill="#b9c9c4">'+(t===0?'cue':t)+'</text>';
+ return '<article>'+title+' · '+(ok?'<strong>Exact</strong>':'<small>Miss</small>')+' · '+first.map(t=>t??'—').join(' / ')+'<svg role="img" aria-label="Beat timeline" viewBox="0 0 890 140">'+s+'</svg></article>';
+}
+function show(){plots.innerHTML=panel('hold','Inhibitory hold · 40 ticks')+panel('wait','Wait only · 40 ticks')+panel('gated','Muted during preparation')+panel('open','Always open')+panel('zero','No readout')+panel('short','Muted · shorter teaching');}
+seed.onchange=trial.onchange=show;document.querySelector('#next').onclick=()=>{trial.selectedIndex=(trial.selectedIndex+1)%12;show()};show();
+</script></html>
+
