@@ -1,0 +1,1162 @@
+{
+ "wall": [
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    64
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    65
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    64
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    65
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    67
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    55
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    65
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    65
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    63
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    65
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    62
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    58
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    64
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    64
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  }
+ ],
+ "short_wall": [
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    21,
+    29
+   ],
+   "exact": true
+  }
+ ],
+ "fresh": [
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  }
+ ],
+ "idle": [
+  {
+   "times": [
+    5,
+    13,
+    null,
+    27
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    32
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    72,
+    28,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    31
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    null
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    30
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    36
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    32
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    27
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    null,
+    32
+   ],
+   "exact": false
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  },
+  {
+   "times": [
+    5,
+    13,
+    29,
+    39
+   ],
+   "exact": true
+  }
+ ]
+}

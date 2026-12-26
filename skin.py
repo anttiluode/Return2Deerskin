@@ -1,0 +1,127 @@
+"""Spatial replay with the reduced ecg.json loops."""
+import json
+from pathlib import Path
+import numpy as np
+from gn.core import Colony
+
+SIZE = 25
+MID = SIZE // 2
+STIM = -0.28
+PATTERNS = {str(g): [g]*3 for g in (5, 6, 8, 10, 12, 14, 16)}
+PATTERNS["mixed"] = [8, 16, 10]
+
+
+class Skin:
+    """One excitable lattice per speaker. No wraparound or event queue."""
+
+    def __init__(self, seed):
+        self.open = np.random.default_rng(seed).random((4, SIZE, SIZE)) >= .12
+        self.open[:, MID-1:MID+2, MID-1:MID+2] = True
+        self.age = np.zeros_like(self.open, dtype=np.int16)
+
+    def advance(self, beats):
+        a = self.age
+        f = a == 1
+        near = np.zeros_like(f)
+        near[:, 1:] |= f[:, :-1]
+        near[:, :-1] |= f[:, 1:]
+        near[:, :, 1:] |= f[:, :, :-1]
+        near[:, :, :-1] |= f[:, :, 1:]
+        ready = (a == 0) & self.open & near
+        a[a > 0] += 1
+        a[a > 40] = 0
+        a[ready] = 1
+        a[beats, MID, MID] = 1
+        return a == 1
+
+
+def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=False,
+            wall=False, phase=0, idle=0):
+    skin = Skin(seed)
+    if cut:
+        skin.open[:, MID-1:MID+2, MID-1:MID+2] = False
+    if wall:
+        y, x = np.indices((SIZE, SIZE)) - MID
+        skin.open[1, (np.maximum(abs(x), abs(y)) == 4) & ~((y == -4) & (x == 0))] = False
+    col = Colony(4, rng=np.random.default_rng(seed + 10000 + phase))
+    for _ in range(idle):
+        col.step()
+    memory = np.zeros_like(skin.open, dtype=float)
+    prev = col.own > 3 if idle else np.zeros(4, bool)
+    last = np.full(4, -100)
+    pending = np.zeros(4, bool)
+    start = np.full(4, -100)
+    events = []
+    frames = []
+    for t in range(125 if cue is None else 90):
+        # The front visible at the end of the last step drives this step.
+        front = skin.age == 1
+        fire = np.zeros(4, bool)
+        if tutor is not None:
+            for i, tick in enumerate(tutor):
+                if tick == t:
+                    fire[i] = True
+                    if i:
+                        memory[i-1] = front[i-1]
+        else:
+            drive = (front * weights).sum(axis=(1, 2))
+            fire[1:] = drive[:-1] > .5
+            fire &= (t - last >= 10) & (t - start >= 10)
+            if t == 0 and cue is not None:
+                fire[cue] = True
+        start[fire] = t
+        high = col.step(force=np.where(fire | pending, STIM, np.nan)) > 3
+        pending = fire
+        on = high & ~prev
+        prev = high
+        last[on] = t + 1
+        for i in np.flatnonzero(on):
+            events.append((int(i), t+1, bool(t+1-start[i] == 5)))
+        if slow:
+            hold = ((t + 1 - last) % 2 == 1) & ~on
+            old = skin.age[hold].copy()
+            skin.advance(on)
+            skin.age[hold] = old
+            wave = skin.age == 1
+        else:
+            wave = skin.advance(on)
+        if trace:
+            frames.append([np.flatnonzero(x).tolist() for x in wave])
+    memory /= np.maximum(1, memory.sum(axis=(1, 2), keepdims=True))
+    return memory, events, frames
+
+
+def score(events, spontaneous=False):
+    first = [next((t for j, t, driven in events if j == i and (driven or (i == 0 and spontaneous))), None)
+             for i in range(4)]
+    if None in first or (not spontaneous and first[0] != 5):
+        return None
+    hops = np.diff(first)
+    return hops.tolist() if np.all(hops > 0) else None
+
+
+def experiment(n=32):
+    report = {}
+    for name, gaps in PATTERNS.items():
+        rows = {k: [] for k in ('intact', 'shuffle', 'cut', 'silent', 'slow')}
+        for seed in range(n):
+            w, _, _ = episode(seed, tutor=np.cumsum([0]+gaps))
+            shuffled = w.copy()
+            rng = np.random.default_rng(seed+20000)
+            for layer in shuffled:
+                rng.shuffle(layer.reshape(-1))
+            for condition in rows:
+                _, events, _ = episode(seed, weights=shuffled if condition == 'shuffle' else w,
+                                       cut=condition == 'cut', slow=condition == 'slow',
+                                       cue=None if condition == 'silent' else 0)
+                rows[condition].append(score(events, condition == 'silent'))
+        report[name] = rows
+        print(name, {k: (v.count(gaps), sum(x is not None for x in v)) for k,v in rows.items()})
+    return report
+
+
+if __name__ == '__main__':
+    Path('results.json').write_text(json.dumps(experiment(), indent=1)+'\n')
+
+
+

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Return2Deerskin · Wave lab</title>
+<style>
+*{box-sizing:border-box}body{margin:5vw auto;background:#101917;color:#efeada;font:16px/1.55 system-ui;width:min(92%,1100px)}
+header,.tools,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between;font:13px monospace;color:#93cbbb;letter-spacing:1px}
+h1{font:normal clamp(38px,7vw,86px)/1 Georgia;margin:38px 0 15px;letter-spacing:-.05em}
+p{max-width:710px;color:#c0cec7}button,select{background:#20342f;border:1px solid #45655b;border-radius:6px;color:inherit;padding:10px;font:inherit}
+button{background:#a2e8cc;color:#10231b;cursor:pointer;min-width:88px}main{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0}
+canvas{width:100%;display:block;border-radius:5px;margin:8px 0}article{font:14px monospace}input{width:100%;accent-color:#ffc37c}
+b{color:#ffc37c}i{color:#87eed3;font-style:normal}footer{margin-top:28px;border-top:1px solid #365149;padding-top:16px}a{color:inherit}
+@media(max-width:680px){main{grid-template-columns:1fr 1fr} article{font-size:12px}}
+</style>
+<header>GEOMETRIC NEURON / 08 <span>SEED 00 · RECORDED PROBE</span></header>
+<h1>Return2Deerskin</h1>
+<p>Where does a rhythm live? Each beat sends a <i>wave</i> across a perforated sheet. When it reaches the <b>gold listening cells</b>, the next loop gets a stimulus. The fourth sheet has no listener.</p>
+<div class="tools"><label>Teaching <select id="pattern"><option value="mixed">8 → 16 → 10</option></select></label>
+<label>Replay <select id="mode"><option value="normal">Intact</option><option value="slow">Half speed</option><option value="wall">Wall on B</option><option value="cut">Cut around source</option></select></label>
+<button id="play">Play</button><button id="reset">Reset</button></div>
+<main></main>
+<footer><span id="tick"></span><span id="result"></span></footer>
+<input id="time" aria-label="Tick" type="range" min="1" max="90" value="21">
+<p>Scrub through the actual Python run. A white cell marks a wave at a listening point. Beat times below each sheet include autonomous beats marked with *. Compare the wall on B at 8 ticks and at the mixed rhythm. Try half speed and watch D beat on its own before the signal can take effect.</p>
+<footer>25 × 25 / FOUR NEIGHBORS <a href="https://github.com/anttiluode/Return2Deerskin">Methods &amp; data ↗</a></footer>
+<script src="traces.js"></script>
+<script>
+const el=id=>document.getElementById(id), timeBar=el('time'), run=el('play');
+for(let g of [5,6,8,10,12,14,16])el('pattern').add(new Option(g+' ticks',g));
+const panels=Array.from('ABCD',letter=>{
+ const a=document.createElement('article');
+ a.innerHTML=letter+'<canvas width="300" height="300"></canvas><span></span>';
+ document.querySelector('main').append(a);return a;
+});
+function draw(){
+ const t=+timeBar.value,mode=el('mode').value,d=traces[el('pattern').value+mode];
+ const stamps=[];
+ panels.forEach((p,i)=>{
+ const ctx=p.querySelector('canvas').getContext('2d'),f=d.frames[t-1][i];
+ ctx.fillStyle='#0a100f';ctx.fillRect(0,0,300,300);
+ for(let j=0;j<625;j++){
+ const x=j%25,y=Math.floor(j/25),tap=d.taps[i].includes(j);
+ if(mode==='wall'&&i===1&&Math.max(Math.abs(x-12),Math.abs(y-12))===4&&!(x===12&&y===8)){ctx.fillStyle='#bd7970';ctx.fillRect(x*12,y*12,12,12);continue}
+ if(holes[i].includes(j)||mode==='cut'&&Math.max(Math.abs(x-12),Math.abs(y-12))===1&&j!==312)continue;
+ ctx.fillStyle=f.includes(j)?tap?'white':'#87eed3':tap?'#ffc37c':j===312?'#779b91':'#243732';
+ ctx.fillRect(x*12+1,y*12+1,10,10);
+ }
+ const beats=d.events.filter(e=>e[0]===i&&e[1]<=t);
+ p.querySelector('span').textContent='Beats '+(beats.map(e=>e[1]+(e[2]?'':'*')).join(', ')||'—');
+ stamps.push(beats.find(e=>e[2])?.[1]);
+ });
+ el('tick').textContent='TICK '+t+' / 90';
+ el('result').textContent='DRIVEN GAPS  '+stamps.slice(1).map((v,i)=>v&&stamps[i]?v-stamps[i]:'—').join(' → ');
+}
+let timer;
+function stop(){clearInterval(timer);timer=null;run.textContent='Play'}
+run.onclick=()=>{if(timer)return stop();if(+timeBar.value===90)timeBar.value=1;
+ run.textContent='Pause';timer=setInterval(()=>{timeBar.stepUp();draw();if(+timeBar.value===90)stop()},160)};
+el('reset').onclick=()=>{stop();timeBar.value=1;draw()};
+timeBar.oninput=draw;el('pattern').onchange=el('mode').onchange=draw;draw();
+</script></html>
+
