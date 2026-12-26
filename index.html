@@ -12,16 +12,17 @@ canvas{width:100%;display:block;border-radius:5px;margin:8px 0}article{font:14px
 b{color:#ffc37c}i{color:#87eed3;font-style:normal}footer{margin-top:28px;border-top:1px solid #365149;padding-top:16px}a{color:inherit}
 @media(max-width:680px){main{grid-template-columns:1fr 1fr} article{font-size:12px}}
 </style>
-<header>GEOMETRIC NEURON / 08 <span>SEED 00 · RECORDED PROBE</span></header>
+<header>GEOMETRIC NEURON / 09 <span>SEED 00 · RECORDED PROBE</span></header>
 <h1>Return2Deerskin</h1>
 <p>Where does a rhythm live? Each beat sends a <i>wave</i> across a perforated sheet. When it reaches the <b>gold listening cells</b>, the next loop gets a stimulus. The fourth sheet has no listener.</p>
-<div class="tools"><label>Teaching <select id="pattern"><option value="mixed">8 → 16 → 10</option></select></label>
+<div class="tools"><label>Teaching <select id="pattern"><option value="mixed">8 → 16 → 10</option><option value="cold">Mixed · cold ring on B</option><option value="east">Mixed · cold east arc</option><option value="half">Mixed · half speed</option></select></label>
 <label>Replay <select id="mode"><option value="normal">Intact</option><option value="slow">Half speed</option><option value="wall">Wall on B</option><option value="cut">Cut around source</option></select></label>
 <button id="play">Play</button><button id="reset">Reset</button></div>
 <main></main>
 <footer><span id="tick"></span><span id="result"></span></footer>
 <input id="time" aria-label="Tick" type="range" min="1" max="90" value="21">
-<p>Scrub through the actual Python run. A white cell marks a wave at a listening point. Beat times below each sheet include autonomous beats marked with *. Compare the wall on B at 8 ticks and at the mixed rhythm. Try half speed and watch D beat on its own before the signal can take effect.</p>
+<p><b>Round 9</b> · Set replay to Intact and scrub to tick 40. Compare the three mixed cooling choices. Teaching alone was slowed. The cold ring gives 8 → 15 → 10, the east arc preserves 8 → 16 → 10, and half-speed teaching gives 6 → 10 → 7. These three probes use fresh loop states.</p>
+<p>Scrub through the actual Python run. A white cell marks a wave at a listening point. Beat times below each sheet include autonomous beats marked with *. Compare the wall on B at 8 ticks and at the mixed rhythm. With ordinary mixed teaching, try half-speed replay and watch D beat on its own before the signal can take effect.</p>
 <footer>25 × 25 / FOUR NEIGHBORS <a href="https://github.com/anttiluode/Return2Deerskin">Methods &amp; data ↗</a></footer>
 <script src="traces.js"></script>
 <script>
@@ -59,4 +60,5 @@ run.onclick=()=>{if(timer)return stop();if(+timeBar.value===90)timeBar.value=1;
 el('reset').onclick=()=>{stop();timeBar.value=1;draw()};
 timeBar.oninput=draw;el('pattern').onchange=el('mode').onchange=draw;draw();
 </script></html>
+
 

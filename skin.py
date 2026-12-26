@@ -19,7 +19,7 @@ class Skin:
         self.open[:, MID-1:MID+2, MID-1:MID+2] = True
         self.age = np.zeros_like(self.open, dtype=np.int16)
 
-    def advance(self, beats):
+    def advance(self, beats, cold=None):
         a = self.age
         f = a == 1
         near = np.zeros_like(f)
@@ -30,13 +30,24 @@ class Skin:
         ready = (a == 0) & self.open & near
         a[a > 0] += 1
         a[a > 40] = 0
+        # A cold cell spends one extra tick in transit before firing.
+        if cold is not None:
+            a[a == -1] = 1
+            a[ready & cold] = -1
+            ready &= ~cold
         a[ready] = 1
         a[beats, MID, MID] = 1
         return a == 1
 
 
 def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=False,
-            wall=False, phase=0, idle=0, ticks=None, resume=None, save=None):
+            wall=False, phase=0, idle=0, ticks=None, resume=None, save=None,
+            cold=None, competition=None, rate=None):
+    if rate is not None:
+        p, q, initial = rate
+        if not (0 < p <= q and 0 <= initial < q) or slow or cold is not None or tutor is None:
+            raise ValueError("Use a single fractional clock during teaching")
+        clock = np.full(4, initial, dtype=int)
     skin = Skin(seed)
     if cut:
         skin.open[:, MID-1:MID+2, MID-1:MID+2] = False
@@ -47,6 +58,8 @@ def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=
     for _ in range(idle):
         col.step()
     memory = np.zeros_like(skin.open, dtype=float)
+    if competition is not None:
+        memory = np.zeros((4, *skin.open.shape))
     prev = col.own > 3 if idle else np.zeros(4, bool)
     last = np.full(4, -100)
     pending = np.zeros(4, bool)
@@ -66,11 +79,20 @@ def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=
             for i, tick in enumerate(tutor):
                 if tick == t:
                     fire[i] = True
-                    if i:
+                    if competition is not None:
+                        # Each nonempty wave gets one vote split over its cells.
+                        votes = front / np.maximum(1, front.sum((1,2), keepdims=True))
+                        votes[i] = 0
+                        votes *= np.exp((last - t) / competition)[:, None, None]
+                        memory[i] += votes
+                    elif i:
                         memory[i-1] = front[i-1]
         else:
-            drive = (front * weights).sum(axis=(1, 2))
-            fire[1:] = drive[:-1] > .5
+            if weights.ndim == 4:
+                fire = (front * weights).sum(axis=(1,2,3)) > .5
+            else:
+                drive = (front * weights).sum(axis=(1, 2))
+                fire[1:] = drive[:-1] > .5
             fire &= (t - last >= 10) & (t - start >= 10)
             if t == 0 and cue is not None:
                 fire[cue] = True
@@ -82,19 +104,26 @@ def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=
         last[on] = t + 1
         for i in np.flatnonzero(on):
             events.append((int(i), t+1, bool(t+1-start[i] == 5)))
-        if slow:
-            hold = ((t + 1 - last) % 2 == 1) & ~on
+        if slow or rate is not None:
+            if rate is None:
+                hold = ((t + 1 - last) % 2 == 1) & ~on
+            else:
+                clock += p
+                hold = (clock < q) & ~on
+                clock %= q
+                clock[on] = initial
             old = skin.age[hold].copy()
             skin.advance(on)
             skin.age[hold] = old
             wave = skin.age == 1
         else:
-            wave = skin.advance(on)
+            wave = skin.advance(on, cold)
         if trace:
             frames.append([np.flatnonzero(x).tolist() for x in wave])
     if save is not None:
         save.extend([col, skin, prev, last - ticks, pending, start - ticks])
-    memory /= np.maximum(1, memory.sum(axis=(1, 2), keepdims=True))
+    total = memory.sum(axis=tuple(range(1, memory.ndim)), keepdims=True)
+    memory /= np.where(total > 0, total, 1)
     return memory, events, frames
 
 
