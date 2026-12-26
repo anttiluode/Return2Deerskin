@@ -36,7 +36,7 @@ class Skin:
 
 
 def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=False,
-            wall=False, phase=0, idle=0):
+            wall=False, phase=0, idle=0, ticks=None, resume=None, save=None):
     skin = Skin(seed)
     if cut:
         skin.open[:, MID-1:MID+2, MID-1:MID+2] = False
@@ -51,9 +51,14 @@ def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=
     last = np.full(4, -100)
     pending = np.zeros(4, bool)
     start = np.full(4, -100)
+    if resume is not None:
+        from copy import deepcopy
+        col, skin, prev, last, pending, start = deepcopy(resume)
     events = []
     frames = []
-    for t in range(125 if cue is None else 90):
+    if ticks is None:
+        ticks = 125 if cue is None else 90
+    for t in range(ticks):
         # The front visible at the end of the last step drives this step.
         front = skin.age == 1
         fire = np.zeros(4, bool)
@@ -87,6 +92,8 @@ def episode(seed, tutor=None, weights=None, cue=0, cut=False, trace=False, slow=
             wave = skin.advance(on)
         if trace:
             frames.append([np.flatnonzero(x).tolist() for x in wave])
+    if save is not None:
+        save.extend([col, skin, prev, last - ticks, pending, start - ticks])
     memory /= np.maximum(1, memory.sum(axis=(1, 2), keepdims=True))
     return memory, events, frames
 
@@ -122,6 +129,3 @@ def experiment(n=32):
 
 if __name__ == '__main__':
     Path('results.json').write_text(json.dumps(experiment(), indent=1)+'\n')
-
-
-

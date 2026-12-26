@@ -58,3 +58,7 @@ python export.py
 ```
 
 The last three commands regenerate results.json, followup.json and traces.js respectively. The viewer reads these exported frames from traces.js offline.
+
+## Matched controls
+
+[All-onset results and methods](CONTROLS.md) compare continuous and restarted loops with intact and zero readout. Both retained phase and learned masks can reproduce the mixed rhythm under different conditions.

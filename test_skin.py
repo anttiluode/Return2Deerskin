@@ -29,3 +29,19 @@ class Tests(unittest.TestCase):
         w, _, _ = episode(0, tutor=[0, 5, 10, 15])
         self.assertEqual(score(episode(0, weights=w, cut=True)[1]), [5]*3)
 
+
+    def test_continuation(self):
+        # Split during a two-tick stimulus, preserving the pending tick.
+        w = episode(0, tutor=[0, 8, 24, 34])[0]
+        state = []
+        first = episode(0, weights=w, ticks=9, save=state)[1]
+        rest = episode(0, weights=w, cue=None, resume=state, ticks=116)[1]
+        whole = episode(0, weights=w, ticks=125)[1]
+        self.assertEqual(first + [(i,t+9,d) for i,t,d in rest], whole)
+        self.assertEqual(rest, episode(0, weights=w, cue=None, resume=state, ticks=116)[1])
+
+    def test_spontaneous(self):
+        from controls import metrics
+        events = [(1,1,False)] + [(i,5+8*i,False) for i in range(4)]
+        self.assertEqual(metrics(events, [8]*3, None),
+                         dict(order=False, exact=False, anywhere=True, linked=False))
